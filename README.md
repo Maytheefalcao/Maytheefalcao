@@ -47,8 +47,9 @@ Desenvolvimento de Sistemas do SENAC-RS. Sou apaixonada por tecnologia e jogos â
 <hr>
 
 <h2 align='center'>Statistics</h2>
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Maytheefalcao&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maytheefalcao&layout=compact&theme=tokyonight" />
-</p>
+<div>
+<a href="https://github.com/Maytheefalcao">
+<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maytheefalcao&layout=compact&langs_count=7&theme=dracula"/>
+<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api?username=Maytheefalcao&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+</div>
 <hr>
